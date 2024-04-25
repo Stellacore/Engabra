@@ -30,6 +30,7 @@ SOFTWARE.
 
 #include <iostream> // classic 'hello' style reporting
 
+#include <algorithm>
 
 namespace
 {
@@ -50,7 +51,8 @@ namespace
 
 		constexpr std::string::value_type aDot('.');
 		constexpr long int expDotCount{ 2u };
-		long int const gotDotCount
+		std::iterator_traits<std::string::const_iterator>::difference_type
+			const gotDotCount
 			{ std::count(gotVer.cbegin(), gotVer.cend(), aDot) };
 		if (! (gotDotCount == expDotCount))
 		{
