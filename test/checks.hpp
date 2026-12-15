@@ -23,6 +23,9 @@
 //
 
 
+#pragma once
+
+
 #include "g3io.hpp"
 #include "g3compare.hpp"
 
