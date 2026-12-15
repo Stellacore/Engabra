@@ -44,8 +44,10 @@ set(unitTests
 	test_g3opsMul_ComPlex
 	test_g3opsMul_DirPlex
 	test_g3opsMul_MultiVector
-test_g3opsMul
-test_g3opsMulAll
+	test_g3opsMul
+	test_g3opsMulAll
+
+	test_g3opsPro
 
 	)
 
