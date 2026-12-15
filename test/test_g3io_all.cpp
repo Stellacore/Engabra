@@ -114,7 +114,7 @@ namespace
 		std::size_t ndx{ 0u };
 		for ( ; ndx < istr.size() ; ++ndx)
 		{
-			std::string::size_type const & inchar = istr[ndx];
+			std::string::value_type const & inchar = istr[ndx];
 			bool const isE
 				{  ('e' == inchar)
 				|| ('E' == inchar)
@@ -124,7 +124,7 @@ namespace
 				// skip until end of e-notation part
 				for (std::size_t ntmp{ndx+1u} ; ntmp < istr.size() ; ++ntmp)
 				{
-					std::string::size_type const & tmpchar = istr[ntmp];
+					std::string::value_type const & tmpchar = istr[ntmp];
 					// only worry about spaces for test cases
 					bool const isSpace(' ' == tmpchar);
 					if (isSpace)
