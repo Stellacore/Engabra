@@ -2,28 +2,30 @@
 
 [MIT License](https://mit-license.org/)
 
-# Engabra - ENGineering Geometric AlgeBRA
+# Engabra - ENgineering Geometric AlgeBRA
 
 *A C++ Library enabling  __practical__ engineering computation
 with Geometric Algebra in 3D space.*
 
 ## Introduction
 
-Engabra is lightweight C++ library that supports performing practical
-Engineering computation, modeling, analysis, and simulation in 3D space
-with no other software dependencies.
+Engabra is lightweight C++ library header only library that supports
+performing practical engineering computation, modeling, analysis, and
+simulation in 3D space with no other software dependencies.
 
-The main emphasis is on _practical utility_ (not theoretical abstraction
-nor education, nor experimentation - as is the case for many GA software
-libraries).  The fundamental idea behind engabra is that the library be
-useful for real world computation, modeling and simulation.
+The main emphasis is on _practical utility_ rather than having a focus on
+theoretical abstraction, education and/or experimentation as do many of
+the "Clifford Algebra" package and other template heavy GA software
+packages.  The fundamental idea behind Engabra is to be easy to use and
+effective when working with practical real-world applications.
 
-The focus on 3D space allows providing relationships and operations that
-may not be available in other dimensions. For example splitting multivectors
-into the sum of ComPlex and DirPlex values and using these to implement
-generalized inversion operations as well as other functions that may not
-be defined in higher dimensional spaces (e.g. circular trigonometric
-functions, logarithms of vectors).
+The focus on 3D space allows the library to provide relationships and
+operations that may not be available in theoretical higher dimensional
+spaces. For example decomposing multivectors into the sum of ComPlex and
+DirPlex components, providing functionality directly compatible with
+complex and quaternion number concepts and providing special function
+implementations that are specifically useful in practice (e.g. circular
+trigonometric functions, polar decomposition, complete logarithm, etc).
 
 Quick jump links to below:
 
@@ -821,7 +823,7 @@ Tools for building the library:
 
 ### Directory Structure
 
-Relative to top engabra directory, the directory structure includes
+Relative to top Engabra directory, the directory structure includes
 several subdirectories:
 
 * ./include -- library main source code
