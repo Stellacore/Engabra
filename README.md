@@ -39,7 +39,7 @@ Quick jump links to below:
 
 * [Basic Library Use](#Basic-Library-Use)
 
-** [Code Build Commands](#Code-Build-Commands)
+	* [Code Build Commands](#Code-Build-Commands)
 
 ## Key Features
 
@@ -87,19 +87,19 @@ supports a modern C++ standard compiler (C++17 or later).
   fancy optimizations or 'tricks'). The library should build on nearly any
   (64-bit) device or platform.
 
-** Note: (as of 2023.Q1) implementation has only been built for
-   environments using 64-bit double representations. It is unverified
-   how/if compatible the implementation is with 32-bit double sizes.
+	* Note: (as of 2023.Q1) implementation has only been built for
+	  environments using 64-bit double representations. It is unverified
+	  how/if compatible the implementation is with 32-bit double sizes.
 
 * The CMake build process supports compiling and packaging on a wide
   variety of different operating systems, distributions and hardware
   platforms.
 
-** _Note_ the descriptions herein and associated
-   file/directory/command name conventions are consistent with a
-   \*nix environment.  However, this should not be construed as any
-   sort of limitation on the library, only that a \*nix environment
-   was used to author many of the text files and descriptions.
+	* _Note_ the descriptions herein and associated
+	  file/directory/command name conventions are consistent with a
+	  \*nix environment.  However, this should not be construed as any
+	  sort of limitation on the library, only that a \*nix environment
+	  was used to author many of the text files and descriptions.
 
 #### _Natural Code Syntax_
 
@@ -113,18 +113,18 @@ consuming code.
 
 * There are NO strange operators to memorize.
 
-** Operator overloading only uses the obvious and standard operators
-   (e.g. "\*" for multiplication, "+" for addition, etc).
+	* Operator overloading only uses the obvious and standard operators
+	  (e.g. "\*" for multiplication, "+" for addition, etc).
 
-** For operations not standard to C++ syntax, explicit function
-   names are used (e.g. dot(), wedge(), reverse(), dual()}
+	* For operations not standard to C++ syntax, explicit function
+	  names are used (e.g. dot(), wedge(), reverse(), dual()}
 
-** Division ambiguity is avoid in favor of more explicit constructs
-   involving element inverses. I.e. there is no support for the `/`
-   operator. Instead, multivector "quotients" are supported with
-   explicit and specific operations via the inverse function. E.g.
-   `inverse(vecA)*vecB` or `vecA*inverse(vecB)` according to
-   whichever is actually intended.
+	* Division ambiguity is avoid in favor of more explicit constructs
+	  involving element inverses. I.e. there is no support for the `/`
+	  operator. Instead, multivector "quotients" are supported with
+	  explicit and specific operations via the inverse function. E.g.
+	  `inverse(vecA)*vecB` or `vecA*inverse(vecB)` according to
+	  whichever is actually intended.
 
 #### _Performance_
 
@@ -147,10 +147,10 @@ Engabra is fast to use in practice.
 * Emphasizes 'const' paradigm to support better __compiler optimization__
   as well as easier and more efficient use in multi-threaded applications.
 
-** NOTE: For runtime performance, be sure to compile with
-   optimization enabled. This will remove many "inline" function
-   implementations and optimize away many copy operations (that
-   are present only for clarify of library implementation code).
+	* NOTE: For runtime performance, be sure to compile with
+	  optimization enabled. This will remove many "inline" function
+	  implementations and optimize away many copy operations (that
+	  are present only for clarify of library implementation code).
 
 #### _Limited Overrides_
 
@@ -263,12 +263,6 @@ std::cout << "  moment in structure frame: " << momentInS << std::endl;
 std::cout << "structure attitude 3D angle: " << ang3D << std::endl;
 ```
 
-#### Integration of (e.g. MEMS) rotation rate sensor
-
-```C++
-// TODO - add example here
-```
-
 ## GA Data Types
 
 Fundamental Types: For detail refer to (doxygen-generated) reference
@@ -279,9 +273,6 @@ documentation for classes in file 'g3type.hpp'
 * __double__ -- native C++ type (for convenience and performance where
   constructing a class 'scalar' type is unnecessary). (In algebraic speak,
   this is the "field" over which the 3D geometric algebra is defined).
-
-** TODO/TBD - is this used in 'using' or 'typedef' somewhere? What
-   about using library with other types - e.g. 'float' ?
 
 #### Fundamental Types - Blades
 
@@ -441,50 +432,50 @@ MultiVector. I.e.
 
 * MultiVector = Scalar + Vector + BiVector + TriVector
 
-** The Scalar part is most frequently associated with the magnitude
-   (size, strength) of quantities and other elements in the algebra,
-   e.g. length of vector, size of an angle, etc.
+	* The Scalar part is most frequently associated with the magnitude
+	  (size, strength) of quantities and other elements in the algebra,
+	  e.g. length of vector, size of an angle, etc.
 
-** The Vector part is probably the single type most heavily used
-   for engineering applications.
+	* The Vector part is probably the single type most heavily used
+	  for engineering applications.
 
-** The BiVector part is probably most useful to engineering
-   applications for representing angles in 3D space and describing
-   the (eqatorial) plane of rotation.
+	* The BiVector part is probably most useful to engineering
+	  applications for representing angles in 3D space and describing
+	  the (eqatorial) plane of rotation.
 
-** The TriVector part is probably not used much on its own for
-   engineering applications, but when combined with the Scalar part,
-   provides the rich capabilities of the "complex" number system
-   used to describe waves, and oscillations.
+	* The TriVector part is probably not used much on its own for
+	  engineering applications, but when combined with the Scalar part,
+	  provides the rich capabilities of the "complex" number system
+	  used to describe waves, and oscillations.
 
 The compound types can be considered as different partitioning of af
 general MultiVector
 
 * MultiVector = Spinor + ImSpin
 
-** The Spinor part is generally the most useful since these types
-   are intimately connected with rotation operations and describing
-   the attitude of components and structures. This has great utility
-   in practice.
+	* The Spinor part is generally the most useful since these types
+	  are intimately connected with rotation operations and describing
+	  the attitude of components and structures. This has great utility
+	  in practice.
 
-** The ImSpin type is often associated with intermediate data
-   types that occur during GA operations. Frequently it arises in
-   the context of the product of three Vector entities.
+	* The ImSpin type is often associated with intermediate data
+	  types that occur during GA operations. Frequently it arises in
+	  the context of the product of three Vector entities.
 
 * MultiVector = ComPlex + DirPlex
 
-** This partition is particuarly useful for separating the
-   multiplicatively commutative portions from a multivector and is
-   particuarly important for defining and implementing many of the
-   algebraic functions within this library.
+	* This partition is particuarly useful for separating the
+	  multiplicatively commutative portions from a multivector and is
+	  particuarly important for defining and implementing many of the
+	  algebraic functions within this library.
 
-** The ComPlex type is compatible with `std::complex<double>`.
-   One of the common uses of this type is for electrical circuit
-   and modeling vibration and oscillation of structures.
+	* The ComPlex type is compatible with `std::complex<double>`.
+	  One of the common uses of this type is for electrical circuit
+	  and modeling vibration and oscillation of structures.
 
-** The DirPlex items is a bit unusual. It has application in
-   physics for representing electro magnetic fields, but is perhaps
-   not that useful for engineering applications.
+	* The DirPlex items is a bit unusual. It has application in
+	  physics for representing electro magnetic fields, but is perhaps
+	  not that useful for engineering applications.
 
 #### Component Access
 
@@ -555,15 +546,15 @@ functions provide various grade sign changing operations:
   the mathematical dual of its argument. In 3D space, the dual type
   relationships include:
 
-  ** Scalar <-> TriVector
+  * Scalar <-> TriVector
 
-  ** Vector <-> BiVector
+  * Vector <-> BiVector
 
-  ** Spinor <-> ImSpin
+  * Spinor <-> ImSpin
 
-  ** ComPlex <-> ComPlex  (but with 'real' and 'imaginary' roles exchanged
+  * ComPlex <-> ComPlex  (but with 'real' and 'imaginary' roles exchanged
 
-  ** DirPlex <-> DirPlex  (but with Vector and BiVector roles exchanged
+  * DirPlex <-> DirPlex  (but with Vector and BiVector roles exchanged
 
 #### GA Functions
 
@@ -576,14 +567,14 @@ These are constexpr entities.
 
 * __null()__: various constexpr functions that create "null" instances.
 
-  ** TODO/TBD note template use
+  * E.g. null<Scalar>(), null<Vector>(), ..., null<MultiVector>(), ...
 
 These involve run-time evaluation:
 
 * __isValid()__: test if an item is not a null instance.  Additional
   specialized comparisons include:
 
-  ** __bothAreValid()__: conjunction (&&) of isValid() called on each
+  * __bothAreValid()__: conjunction (&&) of isValid() called on each
      argument.
 
 ##### Basis Vectors
@@ -604,18 +595,18 @@ These are constexpr entities/functions.
 
 * __zero()__: create zero instances of various types
 
-  ** TODO/TBD note template use
+  * E.g. zero<Vector>(), zero<Complex>(), zero<MultiVector>(), etc.
 
 * __one()__: create various types instances with scalar grade value set to 1.
 
-  ** TODO/TBD note template use
+  * E.g. one<Scalar>(), zero<Complex>(), zero<MultiVector>(), etc.
 
 * Useful _double_ type (radian) angle values
 
-  ** __pi__, __piHalf__, __piQtr__: respective fractions of pi
+  * __pi__, __piHalf__, __piQtr__: respective fractions of pi
 
-  ** __turnFull__, __turnHalf__, __turnQtr__: fractions of pi associated with
-     turning motions.
+  * __turnFull__, __turnHalf__, __turnQtr__: fractions of pi associated with
+    turning motions.
 
 ##### Comparision Support
 
@@ -626,13 +617,13 @@ These involve runtime evaluation.
   (allowing for reasonable amount of computation noise). Additional
   specialized comparisons available include:
 
-  ** __isSmallAbs()__: has a absolute value within tolerance near zero
+  * __isSmallAbs()__: has a absolute value within tolerance near zero
 
-  ** __isSmallAbsDiff()__: two values are within isSmallAbs() of each other
+  * __isSmallAbsDiff()__: two values are within isSmallAbs() of each other
 
-  ** __nearlyEqualsAbs()__: two values are same within absolute tolerance
+  * __nearlyEqualsAbs()__: two values are same within absolute tolerance
 
-  ** __nearlyEqualsRel()__: two values are same within relative tolerance
+  * __nearlyEqualsRel()__: two values are same within relative tolerance
 
 * __operator==()__: comparisions for bit-wise identical values.
 
@@ -654,11 +645,11 @@ Blade magnitude and direction (direction only valid for non-zero blades)
   (aka "norm"): (associated with the square root of the scalar part of
   the product of an entity and its reverse):
 
-  ** __magnitude()__: a native __double__ value representing the
-     magnitude of the argument (i.e. sqrt(magSq(arg))
+  * __magnitude()__: a native __double__ value representing the
+    magnitude of the argument (i.e. sqrt(magSq(arg))
 
-  ** __magSq()__: a native __double__ value that is the square of
-     the magnitude of the argument (i.e. arg\*reverse(arg));
+  * __magSq()__: a native __double__ value that is the square of
+    the magnitude of the argument (i.e. arg\*reverse(arg));
 
 * Amplitude - This is a ComPlex type that has a rather abstract
   interpretation. Its main use is in defining an inverse of other types.
@@ -667,27 +658,25 @@ Blade magnitude and direction (direction only valid for non-zero blades)
   over spatial dimensions of size three (as the case here) or less. The
   amplitude may not exist in all cases.
 
-  ** TODO - Amplitude is one component of polar form.
+  * TODO - Amplitude is one component of polar form.
 
-  ** __amplitude()__: a ComPlex quantity that
+  * __amplitude()__: a ComPlex quantity that
 
     TODO ...
 
 * Direction - Decomposition of
 
-  ** TODO - Direction is one component of polar form.
+  * __direction()__: for non-zero arguments, returns a unitary magnitude
+    instance of the same type as argument (i.e. arg/magnitude(arg))
 
-  ** __direction()__: for non-zero arguments, returns a unitary magnitude
-     instance of the same type as argument (i.e. arg/magnitude(arg))
-
-  TODO... should this be in terms of amplitude?
+  * TODO - as a component of polar form `amplitide*direction`
 
 * Polar Form - Decomposition of general multivector into
   Amplitude and (TODO??) Direction
 
-  ** __pairMagDirFrom()__: returns both magnitude and direction of argument
-     (i.e. std::pair\<magnitude(arg), direction(arg)\>). This saves a couple
-     computation operations in the fiarly common case when both are needed.
+  * __pairMagDirFrom()__: returns both magnitude and direction of argument
+    (i.e. `std::pair<magnitude(arg), direction(arg)>`. This saves a few
+    computation operations in the fiarly common case when both are needed.
 
 ##### Unitary Operators
 
@@ -697,24 +686,25 @@ Blade magnitude and direction (direction only valid for non-zero blades)
 
 * __oddverse()__: -- changes algebraic sign on odd grades (vec,tri)
 
-* __dirverse()__: -- changes algebraic sign on directed grades (vec,biv)
+* __dirverse()__: -- changes algebraic sign on directed grades (vec,biv). This
+  is the same as the "Clifford Conjugate" in G3.
 
-* __dual()__: -- this returns the dual of it's argument:
+* __dual()__: -- returns the dual of it's argument, E.g.:
 
-  ** dual(sca) =  e123\*sca (is a TriVector)
+  * dual(sca) =  e123\*sca (is a TriVector)
 
-  ** dual(vec) =  e123\*vec (is a BiVector)
+  * dual(vec) =  e123\*vec (is a BiVector)
 
-  ** dual(biv) = -e123\*biv (is a Vector)
+  * dual(biv) = -e123\*biv (is a Vector)
 
-  ** dual(tri) = -e123\*tri (is a Scalar)
+  * dual(tri) = -e123\*tri (is a Scalar)
 
 ##### Binary Operators
 
 * __operator+()__: binary addition of two items.
 
-  All operations are supported with both arguments of same time.
-  TODO - implement support for mixed type combinations
+    All operations are supported with both arguments of same time.
+    TODO - implement support for mixed type combinations
 
 * __operator-()__: binary "subtraction" of two items.
 
@@ -828,7 +818,7 @@ several subdirectories:
 
 * ./include -- library main source code
 
-  ** ./include/Engabra -- main include file with which to access library.
+  * ./include/Engabra -- main include file with which to access library.
 
 * ./src -- currently (2023.03) not used (is header only project)
 
@@ -842,7 +832,7 @@ several subdirectories:
   can be [Compiling Demo Programs](#Compiling-Demo-Programs) compiled as
   described below).
 
-  ** ./helloEngabra -- example of include, namespaces and basic types
+  * ./helloEngabra -- example of include, namespaces and basic types
 
 ### Header File Structure
 
