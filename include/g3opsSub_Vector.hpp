@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_Vector_INCL_
-#define engabra_g3opsSub_Vector_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator-() overloads for Vector-{...} and {...}-Vector
@@ -131,4 +130,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_Vector_INCL_

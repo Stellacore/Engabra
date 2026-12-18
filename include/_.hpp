@@ -1,7 +1,7 @@
 // 
 // MIT License
 // 
-// Copyright (c) 2023 Stellacore Corporation
+// Copyright (c) 2026 Stellacore Corporation
 // 
 // Permission is hereby granted, free of charge, to any person obtaining a copy
 // of this software and associated documentation files (the "Software"), to deal
@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3NS_INCL_
-#define engabra_g3NS_INCL_
+#pragma once
 
 /*! \file
 \brief Contains ######
@@ -53,4 +52,3 @@ namespace NS
 } // [engabra]
 
 
-#endif // engabra_g3NS_INCL_

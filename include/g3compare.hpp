@@ -23,8 +23,7 @@
 //
 
 
-#ifndef engabra_compare_INCL_
-#define engabra_compare_INCL_
+#pragma once
 
 /*! \file
 \brief Functions for comparing numeric values.
@@ -511,4 +510,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_compare_INCL_

@@ -1,0 +1,2467 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass IEEEtran
+\use_default_options true
+\maintain_unincluded_children false
+\language english
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine biblatex
+\cite_engine_type authoryear
+\biblatex_bibstyle authoryear
+\biblatex_citestyle authoryear
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Derivative/Differential? of Rotation Spinor Exponential
+\end_layout
+
+\begin_layout Section
+Methodology
+\end_layout
+
+\begin_layout Standard
+Spinor, 
+\begin_inset Formula $R,$
+\end_inset
+
+in terms of a bivector angle, 
+\begin_inset Formula $A$
+\end_inset
+
+,
+\begin_inset Formula 
+\begin{equation}
+R=e^{A}\label{eq:RSpinDefViaA}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note that 
+\begin_inset Formula $A$
+\end_inset
+
+ is the 
+\begin_inset Quotes eld
+\end_inset
+
+spinor angle
+\begin_inset Quotes erd
+\end_inset
+
+ which is one half of the physical rotation angle.
+ I.e.
+ for physical rotation through angle 
+\begin_inset Formula $\Theta$
+\end_inset
+
+, the canonical rigid body transformation relationship, comprising vector
+ translation, 
+\begin_inset Formula $t$
+\end_inset
+
+, and three-dimensional rotation, 
+\begin_inset Formula $R$
+\end_inset
+
+, may be expressed as
+\begin_inset Formula 
+\[
+y=R\left(x-t\right)R^{\dagger}
+\]
+
+\end_inset
+
+where
+\begin_inset Formula 
+\[
+R=e^{\frac{1}{2}\Theta}=e^{A}
+\]
+
+\end_inset
+
+and 
+\begin_inset Formula $t$
+\end_inset
+
+ is the translation representing location of the 
+\begin_inset Quotes eld
+\end_inset
+
+y-frame
+\begin_inset Quotes erd
+\end_inset
+
+ origin as it is expressed in the 
+\begin_inset Quotes eld
+\end_inset
+
+x-frame
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Derivative of Rotation 
+\end_layout
+
+\begin_layout Standard
+The derivative of the exponential function in equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:RSpinDefViaA"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ may be expressed in terms of the magnitude, 
+\begin_inset Formula $\omega$
+\end_inset
+
+, and direction, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, decomposition of 
+\begin_inset Formula $A=\omega\Omega$
+\end_inset
+
+, (cf Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Bivector-Mag/Dir-Decomposition"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+).
+\begin_inset Formula 
+\[
+\overline{e^{A}}=\overline{e^{\omega\Omega}}=e^{A}\dot{w}\Omega+\dot{\Omega}\sin\omega
+\]
+
+\end_inset
+
+where the scalar magnitude, 
+\begin_inset Formula $\omega$
+\end_inset
+
+, and bivector unitary direction, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, are,
+\begin_inset Formula 
+\begin{align*}
+\omega & \equiv\sqrt{-A^{2}}\,;\,\forall A\\
+\Omega & \equiv A\omega^{-1}\,;\,A\ne0
+\end{align*}
+
+\end_inset
+
+Note that 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ is 
+\emph on
+not
+\emph default
+ defined for 
+\begin_inset Formula $A=0$
+\end_inset
+
+ (where 
+\begin_inset Formula $\omega=\left|A\right|=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Rotation-Spinor-Derivative"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ presents a basic derivation of these relationships as well as useful alternativ
+e expressions.
+\end_layout
+
+\begin_layout Standard
+One expression format, often useful for operational computation
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+For example, when spinor derivative is to be evaluated with respect to a
+ known rotation angle and its rate of change.
+ I.e.
+ when, the bivector rotation angle, 
+\begin_inset Formula $A$
+\end_inset
+
+, and its bivector derivative, 
+\begin_inset Formula $\dot{A}=\frac{1}{2}\dot{\Theta}$
+\end_inset
+
+, are known, and the corresponding spinor derivative, 
+\begin_inset Formula $\dot{R}=\overline{e^{A}}$
+\end_inset
+
+, is being computed.
+\end_layout
+
+\end_inset
+
+, is the following.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{A}} & =\begin{cases}
+\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\left(\Omega\cdot\dot{A}\right) & 0<\left|A\right|\\
+\dot{A} & 0=\left|A\right|
+\end{cases}
+\end{align*}
+
+\end_inset
+
+In practice, the 
+\begin_inset Quotes eld
+\end_inset
+
+A=0
+\begin_inset Quotes erd
+\end_inset
+
+ case can be utilized when the magnitude 
+\begin_inset Formula $\omega\equiv\left|A\right|$
+\end_inset
+
+ is near or less than about machine precision.
+\end_layout
+
+\begin_layout Standard
+This can be expressed in a somewhat more symmetric form, which is particularly
+ useful for interpretation and analysis,
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{A}} & =\begin{cases}
+e^{A}\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)+\frac{\sin\omega}{\omega}\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right) & 0<\left|A\right|\\
+\dot{A} & 0=\left|A\right|
+\end{cases}\\
+\omega & \equiv\sqrt{-A^{2}}\,;\,\forall A\\
+\Omega & \equiv A\omega^{-1}\,;\,A\ne0
+\end{align*}
+
+\end_inset
+
+In this formulation, the bivector factors, 
+\begin_inset Formula $\dot{A}_{\parallel}\equiv\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\dot{A}_{\perp}\equiv\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right)$
+\end_inset
+
+, are, respectively, the projection and the rejection of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ onto the rotation plane direction, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+.
+ The first term in the first line of the general case, expresses a change
+ in the spinor 
+\begin_inset Formula $R=e^{A}=e^{\omega\Omega}$
+\end_inset
+
+ that is parallel to the plane of rotation, while the second term expresses
+ a change in the spinor that is perpendicular to the rotation plane direction,
+ 
+\begin_inset Formula $\Omega$
+\end_inset
+
+.
+ I.e.
+ the first line above expresses the spinor derivative in component form
+ (for 
+\begin_inset Formula $A\ne0$
+\end_inset
+
+ case),
+\begin_inset Formula 
+\[
+\overline{e^{A}}=e^{A}\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+TODO/TBD - Another form perhaps useful is to express this in terms of the
+ 
+\begin_inset Quotes eld
+\end_inset
+
+small angle term
+\begin_inset Quotes erd
+\end_inset
+
+ and the 
+\begin_inset Quotes eld
+\end_inset
+
+large angle term
+\begin_inset Quotes erd
+\end_inset
+
+.
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\left(e^{A}+\frac{\sin\omega}{\omega}\right)\dot{A}-\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\dot{A}A
+\]
+
+\end_inset
+
+In this expression, the first term has overall magnitude proportional to
+ 
+\begin_inset Formula $\left|\dot{A}\right|$
+\end_inset
+
+, while the second term has overall magnitude proportional to 
+\begin_inset Formula $\omega\left|\dot{A}\right|$
+\end_inset
+
+.
+ Thus, for small angles, 
+\begin_inset Formula $\omega\rightarrow0$
+\end_inset
+
+, the first term becomes dominant
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+E.g., as 
+\begin_inset Formula $\omega$
+\end_inset
+
+ approaches machine precision, the second term 
+\begin_inset Quotes eld
+\end_inset
+
+falls off the word size
+\begin_inset Quotes erd
+\end_inset
+
+ relative to the first term such that the sum is determined entirely by
+ the first term.
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Derivative of Rigid Transformation
+\end_layout
+
+\begin_layout Standard
+The general rigid body transformation may be expressed as
+\begin_inset Formula 
+\[
+y=R\left(x-t\right)R^{\dagger}
+\]
+
+\end_inset
+
+Derivatives for this relationship may be expressed
+\begin_inset Formula 
+\begin{align*}
+\dot{y} & =\dot{R}\left(x-t\right)R^{\dagger}\\
+ & +R\left(\dot{x}-\dot{t}\right)R^{\dagger}\\
+ & +R\left(x-t\right)\dot{R}^{\dagger}
+\end{align*}
+
+\end_inset
+
+The term on the last line is the reverse of the first line such that the
+ sum of the first and last lines is a vector (i.e.
+ any trivector grade of each cancels).
+ Since present interest is with the transformation parameters, assume that
+ 
+\begin_inset Formula $\dot{x}=0$
+\end_inset
+
+ so that,
+\begin_inset Formula 
+\[
+\dot{y}=2\left\langle \dot{R}\left(x-t\right)R^{\dagger}\right\rangle _{1}+R\dot{t}R^{\dagger}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In terms of bivector spinor angle, 
+\begin_inset Formula $A=\frac{1}{2}\Theta$
+\end_inset
+
+, for physical rotation angle, 
+\begin_inset Formula $\Theta$
+\end_inset
+
+, and spinor, 
+\begin_inset Formula $R=e^{\frac{1}{2}\Theta}=e^{A}$
+\end_inset
+
+, this may be expressed as
+\begin_inset Formula 
+\[
+\dot{y}=2\left\langle \overline{e^{A}}\left(x-t\right)e^{-A}\right\rangle _{1}+e^{A}\dot{t}e^{-A}
+\]
+
+\end_inset
+
+or equivalently,
+\begin_inset Formula 
+\[
+\dot{y}=\left\langle 2\overline{e^{A}}\left(x-t\right)e^{-A}+e^{A}\dot{t}e^{-A}\right\rangle _{1}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This can be expanded further by substituting one of the above expressions
+ for the spinor derivative, 
+\begin_inset Formula $\overline{e^{A}}$
+\end_inset
+
+.
+ E.g.
+ in terms of projection and rejection of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ with respect to rotation plane, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\dot{y}=\begin{cases}
+2\left\langle \left(e^{A}\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)\left(x-t\right)e^{-A}\right\rangle _{1}+e^{A}\dot{t}e^{-A} & 0<\left|A\right|\\
+2\left\langle \dot{A}\left(x-t\right)e^{-A}\right\rangle _{1}+e^{A}\dot{t}e^{-A} & 0\simeq\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\dot{y}=\begin{cases}
+\left\langle 2\left(e^{A}\left[\dot{A}_{\parallel}\left(x-t\right)+e^{-A}\frac{\sin\omega}{\omega}\dot{A}_{\perp}\left(x-t\right)+\frac{1}{2}\dot{t}\right]e^{-A}\right)\right\rangle _{1} & 0<\left|A\right|\\
+\left\langle 2\dot{A}\left(x-t\right)e^{-A}+e^{A}\dot{t}e^{-A}\right\rangle _{1} & 0\simeq\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\dot{y}=\begin{cases}
+2\left\langle e^{A}\left[\left(\dot{A}_{\parallel}+e^{-A}\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)\left(x-t\right)+\frac{1}{2}\dot{t}\right]e^{-A}\right\rangle _{1} & 0<\left|A\right|\\
+2\left\langle e^{A}\left[e^{-A}\dot{A}\left(x-t\right)+\frac{1}{2}\dot{t}\right]e^{-A}\right\rangle _{1} & 0\simeq\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\dot{y}=\begin{cases}
+2e^{A}\left\langle \left(\dot{A}_{\parallel}+e^{-A}\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)\left(x-t\right)+\frac{1}{2}\dot{t}\right\rangle _{1}e^{-A} & 0<\left|A\right|\\
+2e^{A}\left\langle e^{-A}\dot{A}\left(x-t\right)+\frac{1}{2}\dot{t}\right\rangle _{1}e^{-A} & 0\simeq\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\dot{y}=\begin{cases}
+2e^{A}\left\langle \left(\dot{A}_{\parallel}+e^{-A}\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)\left(x-t\right)+\frac{1}{2}\dot{t}\right\rangle _{1}e^{-A} & 0<\left|A\right|\\
+2e^{A}\left\langle e^{-A}\dot{A}\left(x-t\right)+\frac{1}{2}\dot{t}\right\rangle _{1}e^{-A} & 0\simeq\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Subsubsection
+Relationship with 
+\begin_inset Formula $\dot{R}$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Plain Layout
+Since, 
+\begin_inset Formula $1=RR^{\dagger}$
+\end_inset
+
+, then
+\begin_inset Formula 
+\begin{align*}
+\dot{1}=0=\overline{RR^{\dagger}} & =\dot{R}R^{\dagger}+R\dot{R}^{\dagger}\\
+ & =\dot{R}R^{\dagger}+\left(\dot{R}R^{\dagger}\right)^{\dagger}\\
+ & =2\left\langle \dot{R}R^{\dagger}\right\rangle _{0}
+\end{align*}
+
+\end_inset
+
+I.e.
+ the scalar grade of 
+\begin_inset Formula $\dot{R}R^{\dagger}$
+\end_inset
+
+ is zero.
+ Since 
+\begin_inset Formula $\dot{R}R^{\dagger}$
+\end_inset
+
+ is a spinor quantity, this means, that it must be a pure bivector grade.
+ I.e.
+ for bivector, 
+\begin_inset Formula $B$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\dot{R}R^{\dagger}=\frac{1}{2}B
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+This means that the spinor derivative, 
+\begin_inset Formula $\dot{R}$
+\end_inset
+
+, may be expressed as
+\begin_inset Formula 
+\[
+\dot{R}=\frac{1}{2}BR
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Use this to update
+\begin_inset Formula 
+\[
+\dot{y}=2\left\langle \dot{R}\left(x-t\right)R^{\dagger}\right\rangle _{1}+R\dot{t}R^{\dagger}
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\dot{y}=2\left\langle \frac{1}{2}BR\left(x-t\right)R^{\dagger}\right\rangle _{1}+R\dot{t}R^{\dagger}
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\dot{y}=\left\langle By\right\rangle _{1}+R\dot{t}R^{\dagger}
+\]
+
+\end_inset
+
+Or overall
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\overline{e^{A}}=\left(e^{A}\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)=\dot{R}=2BR
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+Be^{A}=\frac{1}{2}\left(e^{A}\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+B=\frac{1}{2}\left(e^{A}\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}\right)e^{-A}
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+B=\frac{1}{2}\left(e^{A}\dot{A}_{\parallel}e^{-A}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}e^{-A}\right)
+\]
+
+\end_inset
+
+The parallel component is unaffected by rotation in its own plane
+\begin_inset Formula 
+\[
+B=\frac{1}{2}\left(\dot{A}_{\parallel}+\frac{\sin\omega}{\omega}\dot{A}_{\perp}e^{-A}\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+####
+\end_layout
+
+\begin_layout Section
+\start_of_appendix
+Appendices
+\end_layout
+
+\begin_layout Subsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Bivector-Mag/Dir-Decomposition"
+
+\end_inset
+
+Bivector Magnitude/Direction Decomposition
+\end_layout
+
+\begin_layout Standard
+Decompose bivector, 
+\begin_inset Formula $A\ne0$
+\end_inset
+
+, into scalar magnitude, 
+\begin_inset Formula $\omega$
+\end_inset
+
+, and bivector direction, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, constituents, as
+\begin_inset Formula 
+\[
+A=\omega\Omega
+\]
+
+\end_inset
+
+where
+\begin_inset Formula 
+\begin{equation}
+\omega\equiv\sqrt{AA^{\dagger}}=\left(-A^{2}\right)^{\frac{1}{2}}\label{eq:wMagDef}
+\end{equation}
+
+\end_inset
+
+and
+\begin_inset Formula 
+\begin{equation}
+\Omega\equiv\frac{A}{\left|A\right|}=\frac{A}{\omega}=A\omega^{-1}\label{eq:ODirDef}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Note Comment
+status open
+
+\begin_layout Plain Layout
+or 
+\begin_inset Formula $A\left(-A^{2}\right)^{-\frac{1}{2}}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For the special case in which, 
+\begin_inset Formula $A=0$
+\end_inset
+
+, the magnitude is defined, but a unitary direction is not.
+ I.e.
+\begin_inset Formula 
+\[
+\left(A=0\right)\implies\begin{cases}
+\omega=0\\
+\Omega=\text{undef}
+\end{cases}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Magnitude/Direction-Derivatives"
+
+\end_inset
+
+Magnitude/Direction Derivatives
+\end_layout
+
+\begin_layout Standard
+The first relationship is
+\begin_inset Formula 
+\[
+\dot{A}=\dot{\omega}\Omega+\omega\dot{\Omega}
+\]
+
+\end_inset
+
+from which
+\begin_inset Formula 
+\begin{equation}
+\dot{\omega}\Omega=\dot{A}-\omega\dot{\Omega}\label{eq:wDotO}
+\end{equation}
+
+\end_inset
+
+or
+\begin_inset Formula 
+\begin{equation}
+\omega\dot{\Omega}=\dot{A}-\dot{\omega}\Omega\label{eq:wODot}
+\end{equation}
+
+\end_inset
+
+from which
+\begin_inset Formula 
+\begin{equation}
+\dot{\Omega}=\frac{1}{\omega}\left(\dot{A}-\dot{\omega}\Omega\right)\label{eq:OdotFromAdot}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Derivative of Magnitude
+\end_layout
+
+\begin_layout Standard
+Differentiation of relationship
+\begin_inset space ~
+\end_inset
+
+TODO
+\begin_inset Formula 
+\begin{align*}
+\dot{\omega} & =\overline{\left(-A^{2}\right)^{\frac{1}{2}}}\\
+ & \frac{1}{2}\left(-A^{2}\right)^{-\frac{1}{2}}\left(-\overline{AA}\right)\\
+ & =\frac{1}{2}\left(-A^{2}\right)^{-\frac{1}{2}}\left(-\left(\dot{A}A+A\dot{A}\right)\right)\\
+ & =-\frac{A\cdot\dot{A}}{\left|A\right|}\\
+ & =-\frac{1}{\omega}\left(A\cdot\dot{A}\right)
+\end{align*}
+
+\end_inset
+
+Note that this can also be expressed as
+\begin_inset Formula 
+\[
+\dot{\omega}=-\Omega\cdot\dot{A}
+\]
+
+\end_inset
+
+indicating that 
+\begin_inset Formula $\dot{\omega}$
+\end_inset
+
+ is not defined if 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ is not defined - i.e., 
+\begin_inset Formula $\dot{w}$
+\end_inset
+
+ is not defined for 
+\begin_inset Formula $A=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsubsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Derivative-of-Direction"
+
+\end_inset
+
+Derivative of Direction
+\end_layout
+
+\begin_layout Standard
+Differentiation of relationship
+\begin_inset space ~
+\end_inset
+
+TODO
+\begin_inset Formula 
+\begin{align*}
+\dot{\Omega} & =\overline{A\omega^{-1}}\\
+ & =\dot{A}\omega^{-1}+A\overline{\omega^{-1}}\\
+ & =\dot{A}\omega^{-1}+A\left(-\omega^{-2}\dot{\omega}\right)\\
+ & =\frac{1}{\omega}\left(\dot{A}-\frac{1}{\omega}A\dot{\omega}\right)
+\end{align*}
+
+\end_inset
+
+In terms of 
+\begin_inset Formula $\dot{\omega}$
+\end_inset
+
+ from previous section,
+\begin_inset Formula 
+\begin{align*}
+\dot{\Omega} & =\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega}A\left(\frac{A\cdot\dot{A}}{\left|A\right|}\right)\right)\\
+ & =\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\end{align*}
+
+\end_inset
+
+which agrees directly with equation
+\begin_inset space ~
+\end_inset
+
+TODO as follows (noting the commutative dot product, 
+\begin_inset Formula $\left(\dot{A}\cdot A=A\cdot\dot{A}\right)$
+\end_inset
+
+, is a scalar value that itself commutes with all other algbraic elements
+ including the bivector, 
+\begin_inset Formula $A$
+\end_inset
+
+).
+\begin_inset Formula 
+\begin{align*}
+\dot{\Omega} & =\frac{1}{\omega}\left(\dot{A}-\dot{\omega}\Omega\right)\\
+ & =\frac{1}{\omega}\left(\dot{A}-\left(-\frac{A\cdot\dot{A}}{\left|A\right|}\right)\frac{A}{\omega}\right)\\
+ & =\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This may also be expressed as
+\begin_inset Formula 
+\[
+\dot{\Omega}=\frac{1}{\omega}\left(\dot{A}+\Omega\left(\Omega\cdot A\right)\right)
+\]
+
+\end_inset
+
+For the special case, 
+\begin_inset Formula $A=0$
+\end_inset
+
+, not only is 
+\begin_inset Formula $\omega=0$
+\end_inset
+
+, but also 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ is not defined, so that 
+\begin_inset Formula $\dot{\Omega}$
+\end_inset
+
+ is not defined for the case 
+\begin_inset Formula $A=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsubsection
+Summary of Derivatives
+\end_layout
+
+\begin_layout Paragraph
+General Case, 
+\begin_inset Formula $A\ne0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Useful derivative relationships are the bivector magnitude/direction derivative
+ relationship,
+\begin_inset Formula 
+\begin{equation}
+\dot{A}=\dot{\omega}\Omega+\omega\dot{\Omega}\label{eq:ADot}
+\end{equation}
+
+\end_inset
+
+and the individual constituent derivatives expressed in terms of the total
+ bivector derivative.
+\begin_inset Formula 
+\[
+\dot{\omega}=-\frac{1}{\omega}\left(A\cdot\dot{A}\right)
+\]
+
+\end_inset
+
+and
+\begin_inset Formula 
+\[
+\dot{\Omega}=\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status open
+
+\begin_layout Plain Layout
+The negative sign in this first equation is consistent with the expectation
+ that the bivector dot product is negative if the two operands are approximately
+ aligned (i.e.
+ if 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ is approximately parallel to 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $A\cdot\dot{A}<0$
+\end_inset
+
+ and the change in magnitude, 
+\begin_inset Formula $\dot{w}$
+\end_inset
+
+, is positive as expected.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Paragraph
+Special Case, 
+\begin_inset Formula $A=0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As noted in sections above, neither of the two derivatives, 
+\begin_inset Formula $\dot{\omega}$
+\end_inset
+
+ and 
+\begin_inset Formula $\dot{\Omega}$
+\end_inset
+
+, are defined for the case 
+\begin_inset Formula $A=0$
+\end_inset
+
+.
+ For practical applications, this important special case can be handled
+ by evaluating limits in which 
+\begin_inset Formula $\omega\rightarrow0$
+\end_inset
+
+, along arbitrary directions.
+\end_layout
+
+\begin_layout Subsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Rotation-Spinor-Derivative"
+
+\end_inset
+
+Rotation Spinor Derivative
+\end_layout
+
+\begin_layout Standard
+A simple way to determine the derivative of the spinor exponential, 
+\begin_inset Formula $e^{A}$
+\end_inset
+
+, is by differentiating Euler's identity.
+\end_layout
+
+\begin_layout Subsubsection
+Euler's Identity
+\end_layout
+
+\begin_layout Standard
+The classic Euler's classic identify may be expressed in terms of the magnitude
+ and direction components of bivector, 
+\begin_inset Formula $A=\omega\Omega$
+\end_inset
+
+, as
+\begin_inset Formula 
+\[
+e^{A}=e^{\omega\Omega}=\cos\omega+\Omega\sin\omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Differentiation of Euler's Identity
+\end_layout
+
+\begin_layout Standard
+Direct differentiation yields
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=-\sin\omega\dot{\omega}+\dot{\Omega}\sin\omega+\Omega\cos\omega\dot{\omega}
+\]
+
+\end_inset
+
+which may be rearranged as
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\left(\Omega\cos\omega-\sin\omega\right)\dot{\omega}+\dot{\Omega}\sin\omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Noting that the unitary direction bivector, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, squares to negative one (i.e.
+ 
+\begin_inset Formula $-1=\Omega^{2})$
+\end_inset
+
+, extract a factor of 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ from the first term
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\Omega\left(\cos\omega+\Omega\sin\omega\right)\dot{\omega}+\dot{\Omega}\sin\omega
+\]
+
+\end_inset
+
+and employ Euler's identity to replace the factor in parenthesis with the
+ original exponential,
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\Omega\left(e^{\omega\Omega}\right)\dot{\omega}+\dot{\Omega}\sin\omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ is parallel to the plane of rotation for spinor, 
+\begin_inset Formula $e^{\omega\Omega}$
+\end_inset
+
+, the unitary bivector commutes with the spinor (as well as the scalar,
+ 
+\begin_inset Formula $\dot{\omega}$
+\end_inset
+
+), so that this may also be expressed as,
+\begin_inset Formula 
+\begin{equation}
+\overline{e^{\omega\Omega}}=e^{\omega\Omega}\dot{\omega}\Omega+\dot{\Omega}\sin\omega\label{eq:expDeriv(direct)}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Alternative-Spin-Derivative-Expr"
+
+\end_inset
+
+Alternative Spin-Derivative Expressions
+\end_layout
+
+\begin_layout Paragraph
+Emphasizing Magnitude
+\end_layout
+
+\begin_layout Standard
+The derivative relationship of equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(direct)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ may be expressed in an alternative form by substituting relationship
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:wDotO"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{\omega\Omega}} & =e^{\omega\Omega}\dot{\omega}\Omega+\dot{\Omega}\sin\omega\\
+ & =e^{\omega\Omega}\left(\dot{A}-\omega\dot{\Omega}\right)+\dot{\Omega}\sin\omega\\
+ & =e^{\omega\Omega}\dot{A}-e^{\omega\Omega}\omega\dot{\Omega}+\sin\omega\left(\frac{1}{\omega}\omega\right)\dot{\Omega}
+\end{align*}
+
+\end_inset
+
+With the result
+\begin_inset Formula 
+\begin{equation}
+\overline{e^{\omega\Omega}}=e^{\omega\Omega}\dot{A}-\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right)\omega\dot{\Omega}\label{eq:expDeriv(limitCase1)}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Paragraph
+Emphasizing 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In relationship
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, the changing direction, 
+\begin_inset Formula $\dot{\Omega}$
+\end_inset
+
+, may be replaced with expressions from section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Derivative-of-Direction"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+.
+ E.g.
+ using
+\begin_inset Formula 
+\[
+\dot{\Omega}=\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\]
+
+\end_inset
+
+to obtain
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{A}} & =e^{A}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\omega\frac{1}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)\\
+ & =e^{A}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\end{align*}
+
+\end_inset
+
+This may be rearranged with simple algrebra
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\overline{e^{A}}=e^{A}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{A}}=e^{A}\dot{A}+\left(-e^{A}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)--\frac{\sin\omega}{\omega}\left(\dot{A}+\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{A}}=e^{A}\dot{A}-e^{A}\dot{A}-e^{A}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)+\frac{\sin\omega}{\omega}\dot{A}+\frac{\sin\omega}{\omega}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{A}}=\cancelto{0}{\left(e^{A}\dot{A}-e^{A}\dot{A}\right)}-e^{A}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)+\frac{\sin\omega}{\omega}\dot{A}+\frac{\sin\omega}{\omega}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{A}}=+\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)-\frac{\sin\omega}{\omega}\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{A}}=\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ to yield an expression for the derivative of the exponential in terms of
+ the bivector spinor angle, 
+\begin_inset Formula $A$
+\end_inset
+
+, it's magnitude, 
+\begin_inset Formula $\omega$
+\end_inset
+
+, and the derivative of the spinor angle, 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+, as
+\begin_inset Formula 
+\[
+\overline{e^{A}}=\begin{cases}
+\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\left(A\cdot\dot{A}\right) & 0<\left|A\right|\\
+\dot{A} & 0=\left|A\right|
+\end{cases}
+\]
+
+\end_inset
+
+The general part of this relationship may also be expressed in terms of
+ the rotation direction bivector, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, which, for 
+\begin_inset Formula $A\ne0$
+\end_inset
+
+, is well defined as 
+\begin_inset Formula $\Omega\equiv A\omega^{-1},$
+\end_inset
+
+with 
+\begin_inset Formula $\omega\equiv\sqrt{-A^{2}}$
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{A}} & =\begin{cases}
+\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\left(\Omega\cdot\dot{A}\right) & 0<\left|A\right|\\
+\dot{A} & 0=\left|A\right|
+\end{cases}\\
+\omega & \equiv\sqrt{-A^{2}}\,;\,\forall A\\
+\Omega & \equiv A\omega^{-1}\,;\,A\ne0
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With a touch of basic algebra, this may also be expressed in terms of the
+ spinor angle derivative, 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+, and it's reflection through the plane of rotation, 
+\begin_inset Formula $\Omega\dot{A}\Omega$
+\end_inset
+
+, as follows.
+ Start with
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\left(\Omega\cdot\dot{A}\right)
+\]
+
+\end_inset
+
+and expand the bivector dot product in terms of geometric products,
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\frac{1}{2}\left(\Omega\dot{A}+\dot{A}\Omega\right)
+\]
+
+\end_inset
+
+
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}-\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{2}\left(\Omega\Omega\dot{A}+\Omega\dot{A}\Omega\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}+\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)
+\]
+
+\end_inset
+
+Next distribute the factors in last term,
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}+\left(\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\dot{A}-\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\dot{A}\Omega\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}+\frac{1}{2}e^{A}\dot{A}-\frac{1}{2}\frac{\sin\omega}{\omega}\dot{A}-\frac{1}{2}e^{A}\Omega\dot{A}\Omega+\frac{1}{2}\frac{\sin\omega}{\omega}\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{\sin\omega}{\omega}\dot{A}-\frac{1}{2}\frac{\sin\omega}{\omega}\dot{A}+\frac{1}{2}e^{A}\dot{A}-\frac{1}{2}e^{A}\Omega\dot{A}\Omega+\frac{1}{2}\frac{\sin\omega}{\omega}\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+and group terms by the projection and rejection of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+,
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\frac{\sin\omega}{\omega}\dot{A}+\frac{1}{2}e^{A}\dot{A}-\frac{1}{2}e^{A}\Omega\dot{A}\Omega+\frac{1}{2}\frac{\sin\omega}{\omega}\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\frac{\sin\omega}{\omega}\dot{A}+\frac{1}{2}\frac{\sin\omega}{\omega}\Omega\dot{A}\Omega+\frac{1}{2}e^{A}\dot{A}-\frac{1}{2}e^{A}\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\left(\frac{\sin\omega}{\omega}\left(\dot{A}+\Omega\dot{A}\Omega\right)+e^{A}\left(\dot{A}-\Omega\dot{A}\Omega\right)\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+\overline{e^{\omega\Omega}}=e^{A}\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)+\frac{\sin\omega}{\omega}\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right)\label{eq:expDerivProRej}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In this expression, 
+\begin_inset Formula $\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)$
+\end_inset
+
+, is the projection of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ onto the 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ plane, and 
+\begin_inset Formula $\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right)$
+\end_inset
+
+ is the rejection of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ from this plane of rotation.
+ I.e.
+ this is a decomposition of 
+\begin_inset Formula $\dot{A}$
+\end_inset
+
+ into components that are parallel and orthogonal to the plane of rotation,
+\begin_inset Formula 
+\begin{align*}
+\dot{A} & =\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)+\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right)\\
+ & =\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega+\dot{A}+\Omega\dot{A}\Omega\right)\\
+ & =\frac{1}{2}\left(\dot{A}+\dot{A}-\Omega\dot{A}\Omega+\Omega\dot{A}\Omega\right)\\
+ & =\dot{A}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus, the first term in expression
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDerivProRej"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ expresses the change in the spinor 
+\begin_inset Formula $R=e^{A}=e^{\omega\Omega}$
+\end_inset
+
+ that is parallel to the plane of rotation, and the second term expresses
+ the change in the spinor that is perpendicular to the rotation plane.
+\end_layout
+
+\begin_layout Paragraph
+Rearrange-TODO
+\end_layout
+
+\begin_layout Standard
+E.g.
+ 
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=e^{A}\frac{1}{2}\left(\dot{A}-\Omega\dot{A}\Omega\right)+\frac{\sin\omega}{\omega}\frac{1}{2}\left(\dot{A}+\Omega\dot{A}\Omega\right)
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=e^{A}\frac{1}{2}\dot{A}-e^{A}\frac{1}{2}\Omega\dot{A}\Omega+\frac{\sin\omega}{\omega}\frac{1}{2}\dot{A}+\frac{\sin\omega}{\omega}\frac{1}{2}\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\left(e^{A}+\frac{\sin\omega}{\omega}\right)\dot{A}-\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\Omega\dot{A}\Omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here, the first term remains significant for small angles, while the second
+ term disappears as 
+\begin_inset Formula $\left|A\right|\rightarrow0$
+\end_inset
+
+.
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\left(e^{A}+\frac{\sin\omega}{\omega}\right)\dot{A}-\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\dot{A}A
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Series
+\begin_inset Formula 
+\[
+e^{A}=1+A+\frac{1}{2!}A^{2}+\frac{1}{3!}A^{3}+\dots
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\sin\omega=\omega-\frac{1}{3!}\omega^{3}+\frac{1}{5!}\omega^{5}-\frac{1}{7!}\omega^{7}+\dots
+\]
+
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\frac{\sin\omega}{\omega}=1-\frac{1}{3!}\omega^{2}+\frac{1}{5!}\omega^{4}-\frac{1}{7!}\omega^{6}+\dots
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Sum (using 
+\begin_inset Formula $A^{2}=-\omega^{2}$
+\end_inset
+
+)
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}+\frac{\sin\omega}{\omega}\right) & =1+A+\frac{1}{2!}A^{2}+\frac{1}{3!}A^{3}+\dots\\
+ & +1-\frac{1}{3!}\omega^{2}+\frac{1}{5!}\omega^{4}-\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}+\frac{\sin\omega}{\omega}\right) & =2+A\\
+ & +\frac{1}{2!}A^{2}-\frac{1}{3!}\omega^{2}\\
+ & +\frac{1}{3!}A^{3}+\dots\\
+ & +\frac{1}{5!}\omega^{4}\\
+ & -\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}+\frac{\sin\omega}{\omega}\right) & =2+A\\
+ & -\left(\frac{1}{2!}+\frac{1}{3!}\right)\omega^{2}\\
+ & -\frac{1}{3!}\omega^{2}A+\dots\\
+ & +\frac{1}{5!}\omega^{4}\\
+ & -\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}+\frac{\sin\omega}{\omega}\right) & =2+A+\omega^{2}\left[-\left(\frac{1}{2!}+\frac{1}{3!}\right)-\frac{1}{3!}A+\dots+\frac{1}{5!}\omega^{2}-\frac{1}{7!}\omega^{4}+\dots\right]
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left\{ \frac{1}{2}\left(e^{A}+\frac{\sin\omega}{\omega}\right)\dot{A}\right\}  & =\frac{1}{2}\left(2+\lim_{\omega\rightarrow0}A\right)\dot{A}\\
+ & =\frac{1}{2}\left(2+0\right)\dot{A}\\
+ & =\dot{A}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Diff (using 
+\begin_inset Formula $A^{2}=-\omega^{2}$
+\end_inset
+
+)
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}-\frac{\sin\omega}{\omega}\right) & =1+A+\frac{1}{2!}A^{2}+\frac{1}{3!}A^{3}+\dots\\
+ & -1+\frac{1}{3!}\omega^{2}-\frac{1}{5!}\omega^{4}+\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}-\frac{\sin\omega}{\omega}\right) & =A\\
+ & +\frac{1}{2!}A^{2}+\frac{1}{3!}\omega^{2}\\
+ & +\frac{1}{3!}A^{3}+\dots\\
+ & -\frac{1}{5!}\omega^{4}+\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}-\frac{\sin\omega}{\omega}\right) & =A\\
+ & +\left(-\frac{1}{2!}+\frac{1}{3!}\right)\omega^{2}\\
+ & -\frac{1}{3!}\omega^{2}A+\dots\\
+ & -\frac{1}{5!}\omega^{4}+\frac{1}{7!}\omega^{6}+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\left(e^{A}-\frac{\sin\omega}{\omega}\right) & =A+\omega^{2}\left[\left(-\frac{1}{2!}+\frac{1}{3!}\right)-\frac{1}{3!}A+\dots-\frac{1}{5!}\omega^{2}+\frac{1}{7!}\omega^{4}+\dots\right]
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left\{ \frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\dot{A}A\right\}  & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ A\frac{1}{\omega^{2}}A\dot{A}A+\omega^{2}\left[\left(-\frac{1}{2!}+\frac{1}{3!}\right)-\frac{1}{3!}A+\dots-\frac{1}{5!}\omega^{2}+\frac{1}{7!}\omega^{4}+\dots\right]\frac{1}{\omega^{2}}A\dot{A}A\right\} \\
+ & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ \left[A\frac{1}{\omega^{2}}+\left(-\frac{1}{2!}+\frac{1}{3!}\right)-\frac{1}{3!}A+\dots-\frac{1}{5!}\omega^{2}+\frac{1}{7!}\omega^{4}+\dots\right]A\dot{A}A\right\} \\
+ & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ \left[A\frac{1}{\omega^{2}}+\left(-\frac{1}{2!}+\frac{1}{3!}\right)\right]A\dot{A}A\right\} \\
+ & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ \left[A\frac{1}{\omega^{2}}A\dot{A}A+\left(-\frac{1}{2!}+\frac{1}{3!}\right)A\dot{A}A\right]\right\} 
+\end{align*}
+
+\end_inset
+
+The magnitude of the second term is proportional to 
+\begin_inset Formula $\omega^{2}$
+\end_inset
+
+ and the magnitude of the first term is proportional to 
+\begin_inset Formula $\omega$
+\end_inset
+
+ (via 
+\begin_inset Formula $\omega\frac{1}{\omega^{2}}\omega^{2}$
+\end_inset
+
+ since 
+\begin_inset Formula $\left|\frac{A\dot{A}A}{\omega^{2}}\right|\sim\left|\dot{A}\right|$
+\end_inset
+
+).
+ Thus the first term dominates the second as 
+\begin_inset Formula $\omega\rightarrow0$
+\end_inset
+
+, and the second term approaches zero as does 
+\begin_inset Formula $\left(\omega=\left|A\right|\right)\rightarrow0.$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left\{ \frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\dot{A}A\right\}  & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ \left[A\frac{1}{\omega^{2}}A\dot{A}A+\left(-\frac{1}{2!}+\frac{1}{3!}\right)A\dot{A}A\right]\right\} \\
+ & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ \left[A\frac{1}{\omega^{2}}A\dot{A}A\right]\right\} \\
+ & =\lim_{\omega\rightarrow0}\frac{1}{2}\left\{ 0\frac{A\dot{A}A}{\omega^{2}}\right\} \\
+ & =0
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Summary
+\end_layout
+
+\begin_layout Standard
+This demonstrates that the first term dominates for very small angles (as
+ with instantaneous rotation models) while the second term becomes increasingly
+ significant as angle size increases.
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\frac{1}{2}\left(e^{A}+\frac{\sin\omega}{\omega}\right)\dot{A}-\frac{1}{2}\left(e^{A}-\frac{\sin\omega}{\omega}\right)\frac{1}{\omega^{2}}A\dot{A}A
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Expression Evaluations
+\end_layout
+
+\begin_layout Paragraph
+Case 
+\begin_inset Formula $A\ne0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+When, the spinor angle, 
+\begin_inset Formula $A$
+\end_inset
+
+, is not zero
+\end_layout
+
+\begin_layout Standard
+Equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(direct)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ can be evaluated directly using the magnitude, 
+\begin_inset Formula $\omega$
+\end_inset
+
+, and unitary direction, 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, constituents of bivector, 
+\begin_inset Formula $A$
+\end_inset
+
+.
+ (cf.
+ Appendix
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Bivector-Mag/Dir-Decomposition"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+)
+\end_layout
+
+\begin_layout Paragraph
+Case 
+\begin_inset Formula $A=0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This case is most easily handled by direct differentiation of the exponential
+ function.
+\end_layout
+
+\begin_layout Standard
+For small angle sizes, only the first few terms of the exponential's defining
+ series are significant.
+ Direct differentiation of the this series for small angle sizes may be
+ carried out as,
+\begin_inset Formula 
+\begin{align*}
+\overline{e^{\omega\Omega}} & =\overline{1+\omega\Omega+\frac{1}{2!}\omega^{2}\Omega^{2}+\dots}\\
+ & =0+\overline{\omega\Omega}+\frac{1}{2!}\overline{\left(\omega\Omega\right)^{2}}+\dots\\
+ & =\left(\dot{\omega}\Omega+\omega\dot{\Omega}\right)+\frac{1}{2}\left(2\left(\omega\Omega\right)^{1}\right)\left(\dot{\omega}\Omega+\omega\dot{\Omega}\right)+\dots
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Note Comment
+status open
+
+\begin_layout Plain Layout
+Next higher term
+\begin_inset Formula 
+\begin{align*}
+\frac{1}{3!}\left(\omega\Omega\right)^{3} & =\frac{1}{6}\left(3\left(\omega\Omega\right)^{2}\left(\dot{\omega}\Omega+\omega\dot{\Omega}\right)\right)\\
+ & =\frac{1}{2}\left(\omega\Omega\right)^{2}\left(\dot{\omega}\Omega+\omega\dot{\Omega}\right)\\
+ & =-\frac{1}{2}\omega^{2}\left(\dot{\omega}\Omega+\omega\dot{\Omega}\right)\\
+ & =-\frac{1}{2}\omega^{2}\dot{A}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Employing relationship from equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:ADot"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, leads immediately to
+\begin_inset Formula 
+\[
+\overline{e^{\omega\Omega}}=\dot{A}+\omega\Omega\dot{A}+\mathcal{O}\left(\omega^{2}\right)
+\]
+
+\end_inset
+
+for which the limit as 
+\begin_inset Formula $\omega\rightarrow0$
+\end_inset
+
+, is determined immediately as
+\begin_inset Formula 
+\[
+\lim_{\omega\rightarrow0}\left(\overline{e^{\omega\Omega}}\right)=\dot{A}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+It is easy to show that this is also consistent with the limit case for
+ equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, which, for the case, 
+\begin_inset Formula $\omega=\left|A\right|\rightarrow0$
+\end_inset
+
+ is either zero or numerically close to zero.
+ In this case of small rotation angle sizes, the relationship
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(direct)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ involves undefined (or numerically unstable) factors.
+ For this situation, it is useful to work with the alternative formulation
+ provided by equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ and evaluate the limit as 
+\begin_inset Formula $\left(\omega\equiv\left|A\right|\right)\rightarrow0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+, the first term is entirely stable and can be evaluated in terms of the
+ algebraic series definition of the exponential function,
+\begin_inset Formula 
+\[
+e^{\omega\Omega}\equiv1+\omega\Omega+\frac{1}{2!}\omega^{2}\Omega^{2}+\frac{1}{3!}\omega^{3}\Omega^{2}\Omega+\frac{1}{4!}\omega^{4}\Omega^{2}\Omega^{2}+\dots
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $\Omega^{2}=-1$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+e^{\omega\Omega}\equiv1+\omega\Omega-\frac{1}{2!}\omega^{2}-\frac{1}{3!}\omega^{3}\Omega+\frac{1}{4!}\omega^{4}+\dots
+\]
+
+\end_inset
+
+This is the superposition of two alternating series which corresponds directly
+ with Euler's identity
+\begin_inset Formula 
+\[
+e^{\omega\Omega}=\cosh\left(\omega\Omega\right)+\sinh\left(\omega\Omega\right)=\cos\omega+\Omega\sin\omega
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This series can be used to evaluate the limit,
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left(e^{\omega\Omega}\dot{A}\right) & =\lim_{\omega\rightarrow0}\left(\left(1+\omega\Omega-\frac{1}{2!}\omega^{2}-\frac{1}{3!}\omega^{3}\Omega+\dots\right)\dot{A}\right)\\
+ & =\left(\left(1+0\right)\dot{A}\right)\\
+ & =\dot{A}
+\end{align*}
+
+\end_inset
+
+The next item of interest from relationship
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ is
+\begin_inset Formula 
+\[
+\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right)\omega=\omega e^{\omega\Omega}-\sin\omega
+\]
+
+\end_inset
+
+The exponential function may be expanded as above.
+ In similar fashion, the sin function may be expressed in series form as
+\begin_inset Formula 
+\begin{align*}
+\sin\omega & =\omega-\frac{1}{3!}\omega^{3}+\frac{1}{5!}\omega^{5}-\mathcal{O}\left(\omega^{6}\right)
+\end{align*}
+
+\end_inset
+
+and the two series may be combined
+\begin_inset Formula 
+\begin{align*}
+\omega e^{\omega\Omega}-\sin\omega & =\left(\omega+\omega^{2}\Omega-\frac{1}{2!}\omega^{3}-\frac{1}{3!}\omega^{4}\Omega+\frac{1}{4!}\omega^{5}+\dots\right)\\
+ & -\left(\omega-\frac{1}{3!}\omega^{3}+\frac{1}{5!}\omega^{5}-\mathcal{O}\left(\omega^{6}\right)\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+TODO - remove 
+\begin_inset Formula $\Omega$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\omega e^{\omega\Omega}-\sin\omega & =\left(\omega+\omega A-\frac{1}{2!}\omega^{3}-\frac{1}{3!}\omega^{3}A+\frac{1}{4!}\omega^{5}+\dots\right)\\
+ & -\left(\omega-\frac{1}{3!}\omega^{3}+\frac{1}{5!}\omega^{5}-\mathcal{O}\left(\omega^{6}\right)\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{align*}
+\omega e^{\omega\Omega}-\sin\omega & =\omega-\omega\\
+ & +\omega^{2}\Omega\\
+ & -\frac{1}{2!}\omega^{3}+\frac{1}{3!}\omega^{3}\\
+ & -\frac{1}{3!}\omega^{4}\Omega\\
+ & -\frac{1}{5!}\omega^{5}+\frac{1}{4!}\omega^{5}\\
+ & +\mathcal{O}\left(\omega^{6}\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{align*}
+\omega e^{\omega\Omega}-\sin\omega & =0\\
+ & +\omega^{2}\Omega\\
+ & +\left(\frac{1}{3!}-\frac{1}{2!}\right)\omega^{3}\\
+ & -\frac{1}{3!}\omega^{4}\Omega\\
+ & +\left(\frac{1}{4!}-\frac{1}{5!}\right)\omega^{5}\\
+ & +\mathcal{O}\left(\omega^{6}\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\omega e^{\omega\Omega}-\sin\omega & =\omega^{2}\left(1-\frac{1}{3!}\omega^{2}\right)\Omega\\
+ & +\omega^{3}\left(\left(\frac{1}{3!}-\frac{1}{2!}\right)+\left(\frac{1}{4!}-\frac{1}{5!}\right)\omega^{2}\right)\\
+ & +\mathcal{O}\left(\omega^{6}\right)
+\end{align*}
+
+\end_inset
+
+For which the limit is evaluated readily as
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left(\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right)\omega\right) & =\lim_{\omega\rightarrow0}\left(\omega^{2}+\mathcal{O}\left(\omega^{3}\right)\right)\\
+ & =0
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status open
+
+\begin_layout Plain Layout
+The next item of interest is
+\begin_inset Formula 
+\[
+e^{\omega\Omega}-\frac{\sin\omega}{\omega}
+\]
+
+\end_inset
+
+The exponential function may be expanded as above.
+ In similar fashion, the sync function may be expressed in series form as
+\begin_inset Formula 
+\begin{align*}
+\frac{\sin\omega}{\omega} & =\frac{1}{\omega}\left(\omega-\frac{1}{3!}\omega^{3}+\frac{1}{5!}\omega^{5}-\dots\right)\\
+ & =\left(1-\frac{1}{3!}\omega^{2}+\frac{1}{5!}\omega^{4}-\dots\right)
+\end{align*}
+
+\end_inset
+
+and the two series may be combined
+\begin_inset Formula 
+\begin{align*}
+e^{\omega\Omega}-\frac{\sin\omega}{\omega} & =\left(1+\omega\Omega-\frac{1}{2!}\omega^{2}-\frac{1}{3!}\omega^{3}\Omega+\dots\right)\\
+ & -\left(1-\frac{1}{3!}\omega^{2}+\frac{1}{5!}\omega^{4}-\dots\right)
+\end{align*}
+
+\end_inset
+
+such that
+\begin_inset Formula 
+\[
+e^{\omega\Omega}-\frac{\sin\omega}{\omega}=\omega\left(\Omega+\left(\frac{1}{3!}-\frac{1}{2!}\right)\omega^{2}+\mathcal{O}\left(\omega^{3}\right)\right)
+\]
+
+\end_inset
+
+For which the limit is
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right) & =\lim_{\omega\rightarrow0}\left(\omega\left(\Omega+\left(\frac{1}{3!}-\frac{1}{2!}\right)\omega^{2}+\mathcal{O}\left(\omega^{3}\right)\right)\right)\\
+ & =0
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Using these above results, expression
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ can be evaluated in the limit case as 
+\begin_inset Formula $\left(\omega\equiv\left|A\right|\right)\rightarrow0$
+\end_inset
+
+, via
+\begin_inset Formula 
+\begin{align*}
+\lim_{\omega\rightarrow0}\left(\overline{e^{\omega\Omega}}\right) & =\lim_{\omega\rightarrow0}\left(e^{\omega\Omega}\dot{A}-\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right)\omega\dot{\Omega}\right)\\
+ & =\lim_{\omega\rightarrow0}\left(e^{\omega\Omega}\dot{A}\right)-\lim_{\omega\rightarrow0}\left(\left(e^{\omega\Omega}-\frac{\sin\omega}{\omega}\right)\omega\right)\dot{\Omega}\\
+ & =\dot{A}-0\dot{\Omega}\\
+ & =\dot{A}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This demonstrates that equation
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:expDeriv(limitCase1)"
+plural "false"
+caps "false"
+noprefix "false"
+
+\end_inset
+
+ is correct in the limit of small angle sizes.
+\end_layout
+
+\end_body
+\end_document

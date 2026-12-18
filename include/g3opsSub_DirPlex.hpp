@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_DirPlex_INCL_
-#define engabra_g3opsSub_DirPlex_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator-() overloads for DirPlex-{...} and {...}-DirPlex
@@ -123,4 +122,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_DirPlex_INCL_

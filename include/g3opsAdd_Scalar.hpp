@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsAdd_Scalar_INCL_
-#define engabra_g3opsAdd_Scalar_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator+() overloads for Scalar+{...} and {...}+Scalar
@@ -129,4 +128,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsAdd_Scalar_INCL_

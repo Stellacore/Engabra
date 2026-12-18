@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_TriVector_INCL_
-#define engabra_g3opsSub_TriVector_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator-() overloads for TriVector-{...} and {...}-TriVector
@@ -130,4 +129,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_TriVector_INCL_

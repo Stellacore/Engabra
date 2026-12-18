@@ -6,17 +6,28 @@ cmake_minimum_required(VERSION 3.13)
 
 set(aProjName "Engabra")
 set(${aProjName}LibName Engabra)
-set(aProjVersion "0.2.3") # Set based on features, updates and patches
+set(aProjVersion "0.3.0") # Set based on features, updates and patches
 
 # Get source code identifier (e.g. hash code from git repo)
+##
+## TODO - need to change how git commit info is obtained
+##      Currently failes on github action/workflow (may not be way to fix?)
+##
+##      In any case: Useful links for improving the method
+##      * https://jonathanhamberg.com/post/cmake-embedding-git-hash/
+##      * https://stackoverflow.com/questions/1435953
+##		   /how-can-i-pass-git-sha1-to-compiler-as-definition-using-cmake
+##
 include(./cmake/func_setReleaseTag.cmake)
 setReleaseTag(aSourceIdentity)
 
-project(
-	${aProjName}
-	VERSION ${aProjVersion}
-	DESCRIPTION "Practical C++ Geometric Algebra Computation for Engineering"
-	LANGUAGES CXX
+project(${aProjName}
+	VERSION
+		${aProjVersion}
+	DESCRIPTION
+		"Practical C++ Geometric Algebra Computation for Engineering"
+	LANGUAGES
+		CXX
 	)
 
 

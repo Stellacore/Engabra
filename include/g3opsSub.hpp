@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_INCL_
-#define engabra_g3opsSub_INCL_
+#pragma once
 
 /*! \file
 \brief This file gathers include directives for all g3opsSub_<>.hpp files.
@@ -53,4 +52,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_INCL_

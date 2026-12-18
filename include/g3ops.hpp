@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3ops_INCL_
-#define engabra_g3ops_INCL_
+#pragma once
 
 /*! \file
 \brief File to include all other g3ops*.hpp operator groupings.
@@ -37,6 +36,6 @@
 // Binary operations
 #include "g3opsAdd_same.hpp"
 #include "g3opsMul.hpp"
+#include "g3opsPro.hpp"
 
 
-#endif // engabra_g3ops_INCL_

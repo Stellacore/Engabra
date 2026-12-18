@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsMul_BiVector_INCL_
-#define engabra_g3opsMul_BiVector_INCL_
+#pragma once
 
 /*! \file
  * \brief Implementation of operator*() for BiVector*{...}
@@ -376,4 +375,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsMul_BiVector_INCL_

@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3validity_INCL_
-#define engabra_g3validity_INCL_
+#pragma once
 
 /*! \file
 \brief Types and functions for testing instance validity (e.g. null, isValid()).
@@ -184,4 +183,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3validity_INCL_

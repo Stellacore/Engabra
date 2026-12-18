@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3publish_INCL_
-#define engabra_g3publish_INCL_
+#pragma once
 
 /*! \file
 \brief Including this file promotes namespaces declarations.
@@ -94,4 +93,3 @@ namespace
 } // [annon]
 
 
-#endif // engabra_g3publish_INCL_
