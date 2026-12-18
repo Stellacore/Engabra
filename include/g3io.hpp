@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3io_INCL_
-#define engabra_g3io_INCL_
+#pragma once
 
 /*! \file
 \brief Provides I/O function support for G3 entities.
@@ -747,4 +746,3 @@ namespace
 
 } // [anon]
 
-#endif // engabra_g3io_INCL_

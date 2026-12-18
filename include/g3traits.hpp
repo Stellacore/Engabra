@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3traits_INCL_
-#define engabra_g3traits_INCL_
+#pragma once
 
 /*! \file
 \brief Constructs useful for template constructions.
@@ -175,4 +174,3 @@ namespace is
 } // [engabra]
 
 
-#endif // engabra_g3traits_INCL_

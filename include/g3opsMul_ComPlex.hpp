@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsMul_ComPlex_INCL_
-#define engabra_g3opsMul_ComPlex_INCL_
+#pragma once
 
 /*! \file
  * \brief Implementation of operator*() for ComPlex*{...}
@@ -262,4 +261,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsMul_ComPlex_INCL_

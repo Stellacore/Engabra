@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsAdd_same_INCL_
-#define engabra_g3opsAdd_same_INCL_
+#pragma once
 
 /*! \file
  * \brief Binary addition operators for like types.
@@ -158,4 +157,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsAdd_same_INCL_

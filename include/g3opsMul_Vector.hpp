@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsMul_Vector_INCL_
-#define engabra_g3opsMul_Vector_INCL_
+#pragma once
 
 /*! \file
  * \brief Implementation of operator*() for Vector*{...}
@@ -329,4 +328,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsMul_Vector_INCL_

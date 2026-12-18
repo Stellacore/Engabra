@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_test_g3opsMul_INCL_
-#define engabra_test_g3opsMul_INCL_
+#pragma once
 
 /*! \file
 \brief Contains data values useful for test code.
@@ -79,6 +78,4 @@ namespace g3
 
 } // [engabra]
 
-
-#endif // engabra_test_g3opsMul_INCL_
 

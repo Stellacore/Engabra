@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_MultiVector_INCL_
-#define engabra_g3opsSub_MultiVector_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator-() for MultiVector-{...} and {...}-MultiVector
@@ -154,4 +153,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_MultiVector_INCL_

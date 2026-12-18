@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsPro_INCL_
-#define engabra_g3opsPro_INCL_
+#pragma once
 
 /*! \file
 \brief Binary product operations (e.g. dot, anti, wedge) for all types.
@@ -256,4 +255,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsPro_INCL_

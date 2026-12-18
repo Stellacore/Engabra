@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3type_INCL_
-#define engabra_g3type_INCL_
+#pragma once
 
 /*! \file
 \brief Fundamental types (dimension basis blades) for G3.
@@ -873,4 +872,3 @@ namespace priv
 } // [engabra]
 
 
-#endif // engabra_g3type_INCL_

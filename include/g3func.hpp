@@ -23,8 +23,7 @@
 //
 
 
-#ifndef g3_g3func_INCL_
-#define g3_g3func_INCL_
+#pragma once
 
 /*! \file
 \brief Useful mathematics operations and function extensions to G3 algebra.
@@ -809,4 +808,3 @@ std::cout << " sum  : " << epa123 + ena123 << std::endl;
 
 } // [engabra]
 
-#endif // g3_g3func_INCL_
