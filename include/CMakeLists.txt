@@ -40,6 +40,7 @@ set(${aProjName}PublicHeaders
 	g3opsMul_Spinor.hpp
 	g3opsMul_TriVector.hpp
 	g3opsMul_Vector.hpp
+	g3opsPro.hpp
 	g3opsSub_BiVector.hpp
 	g3opsSub_ComPlex.hpp
 	g3opsSub_DirPlex.hpp
