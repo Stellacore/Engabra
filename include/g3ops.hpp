@@ -36,5 +36,6 @@
 // Binary operations
 #include "g3opsAdd_same.hpp"
 #include "g3opsMul.hpp"
+#include "g3opsPro.hpp"
 
 
