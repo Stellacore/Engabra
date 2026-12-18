@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3NS_INCL_
-#define engabra_g3NS_INCL_
+#pragma once
 
 /*! \file
 \brief Contains ######
@@ -53,4 +52,3 @@ namespace NS
 } // [engabra]
 
 
-#endif // engabra_g3NS_INCL_

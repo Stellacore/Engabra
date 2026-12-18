@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsSub_ComPlex_INCL_
-#define engabra_g3opsSub_ComPlex_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator-() overloads for ComPlex-{...} and {...}-ComPlex
@@ -127,4 +126,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsSub_ComPlex_INCL_

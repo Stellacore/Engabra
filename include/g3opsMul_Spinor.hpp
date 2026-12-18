@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsMul_Spinor_INCL_
-#define engabra_g3opsMul_Spinor_INCL_
+#pragma once
 
 /*! \file
  * \brief Implementation of operator*() for Spinor*{...}
@@ -283,4 +282,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsMul_Spinor_INCL_

@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsAdd_Spinor_INCL_
-#define engabra_g3opsAdd_Spinor_INCL_
+#pragma once
 
 /*! \file
 \brief Contains operator+() overloads for Spinor + {..., MulitVector}
@@ -125,4 +124,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsAdd_Spinor_INCL_

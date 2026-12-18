@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3_INCL_
-#define engabra_g3_INCL_
+#pragma once
 
 /*! \file
 \brief Main package include file - incorporates other dependent includes.
@@ -103,4 +102,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3_INCL_

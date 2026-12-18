@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsMul_TriVector_INCL_
-#define engabra_g3opsMul_TriVector_INCL_
+#pragma once
 
 /*! \file
  * \brief Implementation of operator*() for TriVector*{...}
@@ -294,4 +293,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsMul_TriVector_INCL_

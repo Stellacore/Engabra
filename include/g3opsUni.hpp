@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3opsUni_INCL_
-#define engabra_g3opsUni_INCL_
+#pragma once
 
 /*! \file
 \brief Contains unitary operator functions for basic types
@@ -656,4 +655,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3opsUni_INCL_

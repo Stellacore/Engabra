@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3const_INCL_
-#define engabra_g3const_INCL_
+#pragma once
 
 /*! \file
 \brief Useful constants and entities (zero, unity, basis entities, etc).
@@ -419,4 +418,3 @@ namespace g3
 } // [engabra]
 
 
-#endif // engabra_g3const_INCL_

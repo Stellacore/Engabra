@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_g3_private_INCL_
-#define engabra_g3_private_INCL_
+#pragma once
 
 /*! \file
 \brief Contains internal libary implementation support functions.
@@ -134,4 +133,3 @@ namespace priv
 } // [engabra]
 
 
-#endif // engabra_g3_private_INCL_

@@ -23,8 +23,7 @@
 // 
 
 
-#ifndef engabra_Engabra_INCL_
-#define engabra_Engabra_INCL_
+#pragma once
 
 /*! \file
 \brief Main package include file (equivalent alternative to \<engabra.hpp\>)
@@ -46,6 +45,5 @@ Either approach is functionally equivalent.
 #include "engabra.hpp"
 
 
-#endif // engabra_Engabra_INCL_
 
 /* vim: set filetype=cpp : */
